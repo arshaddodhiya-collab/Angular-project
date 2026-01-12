@@ -1,26 +1,28 @@
+// dynamic styles according to the status
+
 <div class="status-container">
   <h2>📊 Status Board</h2>
 
   @if (items.length === 0) {
-    <p>No records available</p>
+  <p>No records available</p>
   } @else {
 
-    @for (item of items; track item.name; let i = $index) {
-      <div class="card" [ngClass]="getStatusClass(item.status)">
-        <span>{{ item.name }}</span>
+  @for (item of items; track item.name; let i = $index) {
+  <div class="card" [ngClass]="getStatusClass(item.status)">
+    <span>{{ item.name }}</span>
 
-        @if (item.status === 'PENDING') {
-          <small>⏳ Pending</small>
-        }
-
-        @if (item.status === 'APPROVED') {
-          <small>✅ Approved</small>
-        }
-
-        @if (item.status === 'REJECTED') {
-          <small>❌ Rejected</small>
-        }
-      </div>
+    @if (item.status === 'PENDING') {
+    <small>⏳ Pending</small>
     }
+
+    @if (item.status === 'APPROVED') {
+    <small>✅ Approved</small>
+    }
+
+    @if (item.status === 'REJECTED') {
+    <small>❌ Rejected</small>
+    }
+  </div>
+  }
   }
 </div>
