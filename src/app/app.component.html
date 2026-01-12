@@ -1,0 +1,26 @@
+<div class="todo-container">
+  <h2>📝 Todo List (Module Based)</h2>
+
+  <input
+    type="text"
+    placeholder="Enter task"
+    [(ngModel)]="newTask"
+  />
+
+  <button (click)="addTask()">Add</button>
+
+  @if (tasks.length > 0) {
+    <ul>
+      @for (task of tasks; track task; let i = $index) {
+        <li>
+          {{ task }}
+          <button (click)="deleteTask(i)">❌</button>
+        </li>
+      }
+    </ul>
+  } @else {
+    <p>No tasks yet 👀</p>
+  }
+</div>
+
+<router-outlet />

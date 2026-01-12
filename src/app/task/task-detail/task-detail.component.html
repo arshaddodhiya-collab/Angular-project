@@ -1,0 +1,10 @@
+<h2>🧾 Task Detail</h2>
+
+<p><strong>Task ID:</strong> {{ taskId }}</p>
+
+@if (task) {
+  <p><strong>Title:</strong> {{ task.title }}</p>
+  <p><strong>Description:</strong> {{ task.desc }}</p>
+} @else {
+  <p>⚠️ No task data available (page refreshed)</p>
+}

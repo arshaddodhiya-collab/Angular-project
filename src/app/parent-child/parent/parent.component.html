@@ -1,0 +1,14 @@
+<h2>📋 Parent Component</h2>
+
+<div>
+  @for (item of items; track item.id) {
+    <app-child
+      [data]="item"
+      (delete)="onDelete($event)">
+    </app-child>
+  }
+</div>
+
+@if (items.length === 0) {
+  <p>No items left 👀</p>
+}

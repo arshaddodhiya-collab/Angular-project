@@ -1,0 +1,9 @@
+<h2>📋 Task List</h2>
+
+<ul>
+  @for (task of tasks; track task.id) {
+    <li (click)="openTask(task)" style="cursor:pointer">
+      {{ task.title }}
+    </li>
+  }
+</ul>

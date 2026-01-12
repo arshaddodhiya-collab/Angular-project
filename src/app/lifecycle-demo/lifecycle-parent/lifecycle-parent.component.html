@@ -1,0 +1,15 @@
+<h2>🧠 Lifecycle Demo (Parent)</h2>
+
+<button (click)="toggleChild()">
+  Toggle Child Component
+</button>
+
+<button (click)="changeMessage()">
+  Change Input Data
+</button>
+
+<hr>
+
+@if (showChild) {
+  <app-lifecycle-child [message]="parentMessage"></app-lifecycle-child>
+}

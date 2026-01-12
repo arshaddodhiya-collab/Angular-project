@@ -1,0 +1,40 @@
+<h2>🧾 Patient Registration</h2>
+
+<form [formGroup]="patientForm" (ngSubmit)="submit()">
+
+  <label>
+    Name:
+    <input type="text" formControlName="name">
+  </label>
+  @if (patientForm.get('name')?.touched && patientForm.get('name')?.invalid) {
+    <small>Name is required</small>
+  }
+
+  <label>
+    Age:
+    <input type="number" formControlName="age">
+  </label>
+  @if (patientForm.get('age')?.touched && patientForm.get('age')?.invalid) {
+    <small>Valid age is required</small>
+  }
+
+  <label>
+    Gender:
+    <select formControlName="gender">
+      <option value="">Select</option>
+      <option value="M">Male</option>
+      <option value="F">Female</option>
+    </select>
+  </label>
+
+  <label>
+    Email:
+    <input type="email" formControlName="email">
+  </label>
+  @if (patientForm.get('email')?.touched && patientForm.get('email')?.invalid) {
+    <small>Valid email required</small>
+  }
+
+  <button type="submit">Submit</button>
+
+</form>

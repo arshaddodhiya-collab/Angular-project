@@ -1,0 +1,27 @@
+.status-container {
+  width: 420px;
+  margin: 40px auto;
+}
+
+.card {
+  padding: 14px;
+  margin-bottom: 12px;
+  border-radius: 8px;
+  color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 500;
+}
+
+.pending {
+  background-color: #f0ad4e;
+}
+
+.approved {
+  background-color: #5cb85c;
+}
+
+.rejected {
+  background-color: #d9534f;
+}

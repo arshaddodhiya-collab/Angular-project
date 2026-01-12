@@ -1,0 +1,22 @@
+<h2>💱 Currency Converter (Custom Pipe)</h2>
+
+<label>
+  Amount:
+  <input type="number" [(ngModel)]="amount">
+</label>
+
+<br><br>
+
+<label>
+  Conversion Rate:
+  <input type="number" [(ngModel)]="rate">
+</label>
+
+<br><br>
+
+<p>
+  Converted Amount:
+  <strong>
+    {{ amount | currencyConverter:rate:'₹' }}
+  </strong>
+</p>
